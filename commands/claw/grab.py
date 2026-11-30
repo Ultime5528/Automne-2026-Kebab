@@ -24,4 +24,4 @@ class Grab(Command):
         return self.claw.get_position() >= self.position_encoder_claw
 
     def end(self, interrupted: bool):
-        self.claw.maintain()
+        self.claw.stop()

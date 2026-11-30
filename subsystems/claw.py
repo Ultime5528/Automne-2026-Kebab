@@ -9,6 +9,7 @@ class Claw(Subsystem):
     speed_motor = autoproperty(0.1)
     speed_slow = autoproperty(0.05)
     speed_maintain = autoproperty(0.01)
+    position_close_ungrab = autoproperty(1)
 
     def __init__(self):
         super().__init__()

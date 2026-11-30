@@ -10,9 +10,9 @@ class Ungrab(Command):
         self.addRequirements(self.claw)
 
     def execute(self):
-        if self.claw.get_position() >= 1:
+        if self.claw.get_position() >= self.claw.position_close_ungrab:
             self.claw.ungrab()
-        elif self.claw.get_position() <= 1:
+        else:
             self.claw.slow_ungrab()
 
     def isFinished(self) -> bool:
