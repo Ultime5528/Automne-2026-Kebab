@@ -206,11 +206,6 @@
           "visible": true
         }
       },
-      "/SmartDashboard/Claw commands/Reset": {
-        "window": {
-          "visible": true
-        }
-      },
       "/SmartDashboard/Claw commands/Ungrab": {
         "window": {
           "visible": true
@@ -222,10 +217,7 @@
         "left": 245,
         "right": 3942,
         "top": 118,
-        "width": 16.54119300842285,
-        "window": {
-          "visible": true
-        }
+        "width": 16.54119300842285
       },
       "/SmartDashboard/Slider commands/SlideLeft": {
         "window": {

@@ -5,7 +5,6 @@ from ultime.command import Command
 
 class Grab(Command):
 
-    rotation_encoder_claw = autoproperty(10)
 
     def __init__(self, claw: Claw):
         super().__init__()
@@ -13,13 +12,8 @@ class Grab(Command):
         self.addRequirements(self.claw)
 
     def execute(self):
-        if self.claw.get_encoder() <= 9:
-            self.claw.grab()
-        elif self.claw.get_encoder() >= 9:
-            self.claw.slow_grab()
+        self.claw.grab()
 
-    def isFinished(self) -> bool:
-        return self.claw.get_encoder() >= self.rotation_encoder_claw
 
     def end(self, interrupted: bool):
-        self.claw.maintain()
+        self.claw.stop()
