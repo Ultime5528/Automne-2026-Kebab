@@ -19,4 +19,4 @@ class Move_up(Command):
         return self.arm.is_up()
 
     def end(self, interrupted: bool):
-        self.arm.maintain()
+        self.arm.stop()
