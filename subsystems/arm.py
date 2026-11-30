@@ -11,6 +11,7 @@ class Arm(Subsystem):
     speed_motor = autoproperty(0.5)
     speed_slow = autoproperty(0.2)
     speed_maintain = autoproperty(0.05)
+    position_before_switch = autoproperty(1.0)
 
     def __init__(self):
         super().__init__()
@@ -52,7 +53,10 @@ class Arm(Subsystem):
         return self._switch_max.isPressed()
 
     def get_position(self) -> float:
-        return self._motor.getEncoder().getPosition()
+        return self._encoder.getPosition()
+
+    def reset(self):
+        self._encoder.setPosition(0)
 
     def logValues(self):
         super().logValues()
