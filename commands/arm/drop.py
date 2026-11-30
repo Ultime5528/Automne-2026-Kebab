@@ -12,6 +12,5 @@ class Drop(SequentialCommandGroup):
     def __init__(self, claw: Claw, arm: Arm):
         super().__init__(
             Move_up(arm),
-            Ungrab(claw),
-            Maintain(arm)
+            Ungrab(claw)
         )

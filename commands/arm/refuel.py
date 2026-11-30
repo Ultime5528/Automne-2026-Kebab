@@ -14,5 +14,4 @@ class Drop(SequentialCommandGroup):
         super().__init__(
             Move_down(arm),
             Grab(claw),
-            Maintain(arm)
         )
