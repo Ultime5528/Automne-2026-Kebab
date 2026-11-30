@@ -20,4 +20,4 @@ class Ungrab(Command):
 
     def end(self, interrupted: bool):
         self.claw.stop()
-        self.claw._encoder.setPosition(0)
+        self.claw.reset()

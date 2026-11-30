@@ -52,3 +52,6 @@ class Claw(Subsystem):
         self.log("is_open", self.is_open())
         self.log("position", self.get_position())
         self.log("motor_output", self._motor.get())
+
+    def reset(self):
+        self._encoder.setPosition(0)
