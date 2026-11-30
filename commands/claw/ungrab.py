@@ -10,9 +10,9 @@ class Ungrab(Command):
         self.addRequirements(self.claw)
 
     def execute(self):
-        if self.claw.get_encoder() >= 1:
+        if self.claw.get_position() >= self.claw.position_close_ungrab:
             self.claw.ungrab()
-        elif self.claw.get_encoder() <= 1:
+        else:
             self.claw.slow_ungrab()
 
     def isFinished(self) -> bool:
@@ -20,4 +20,4 @@ class Ungrab(Command):
 
     def end(self, interrupted: bool):
         self.claw.stop()
-        self.claw._encoder.setPosition(0)
+        self.claw.reset()
