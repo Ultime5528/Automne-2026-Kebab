@@ -41,7 +41,7 @@
     },
     "###/SmartDashboard/Arm commands/Move_up": {
       "Collapsed": "0",
-      "Pos": "262,53",
+      "Pos": "259,53",
       "Size": "296,71"
     },
     "###/SmartDashboard/Arm commands/Refuel": {
@@ -247,7 +247,7 @@
     "###DIO": {
       "Collapsed": "0",
       "Pos": "580,289",
-      "Size": "162,100"
+      "Size": "162,77"
     },
     "###FMS": {
       "Collapsed": "0",

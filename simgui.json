@@ -36,6 +36,11 @@
           "open": true
         }
       },
+      "SPARK MAX [1]": {
+        "header": {
+          "open": true
+        }
+      },
       "SPARK MAX [1] RELATIVE ENCODER": {
         "header": {
           "open": true
@@ -262,7 +267,12 @@
   "NetworkTables Info": {
     "Server": {
       "open": true
+<<<<<<< HEAD
     }
+=======
+    },
+    "visible": true
+>>>>>>> origin/main
   },
   "NetworkTables View": {
     "visible": false

@@ -25,7 +25,6 @@ class PWM(Immutable):
 
 class DIO(Immutable):
     claw_switch_min = 0
-    arm_switch_min = 1
     arm_switch_max = 2
 
 
