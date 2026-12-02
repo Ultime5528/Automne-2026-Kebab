@@ -10,10 +10,7 @@ class Move_up(Command):
         self.addRequirements(self.arm)
 
     def execute(self):
-        if self.arm.get_encoder() > 1:
-            self.arm.move_up()
-        elif self.arm.get_encoder() <= 1:
-            self.arm.slow_move_up()
+        self.arm.move_up()
 
     def isFinished(self) -> bool:
         return self.arm.is_up()

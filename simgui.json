@@ -36,6 +36,11 @@
           "open": true
         }
       },
+      "SPARK MAX [1]": {
+        "header": {
+          "open": true
+        }
+      },
       "SPARK MAX [1] RELATIVE ENCODER": {
         "header": {
           "open": true
@@ -222,10 +227,7 @@
         "left": 245,
         "right": 3942,
         "top": 118,
-        "width": 16.54119300842285,
-        "window": {
-          "visible": true
-        }
+        "width": 16.54119300842285
       },
       "/SmartDashboard/Slider commands/SlideLeft": {
         "window": {
@@ -272,5 +274,8 @@
       "open": true
     },
     "visible": true
+  },
+  "NetworkTables View": {
+    "visible": false
   }
 }
