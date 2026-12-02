@@ -8,7 +8,6 @@ from commands.slider.right import SlideRight
 from commands.claw.grab import Grab
 from commands.claw.ungrab import Ungrab
 from modules.hardware import HardwareModule
-from commands.claw.reset import Reset
 from ultime.log import Logger
 from ultime.module import Module, ModuleList
 
@@ -34,7 +33,6 @@ class DashboardModule(Module):
         """
         putCommandOnDashboard("Claw", Grab(hardware.claw))
         putCommandOnDashboard("Claw", Ungrab(hardware.claw))
-        putCommandOnDashboard("Claw", Reset(hardware.claw))
 
         """
         Arm
