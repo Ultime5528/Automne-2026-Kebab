@@ -7,12 +7,16 @@ from subsystems.claw import Claw
 from ultime.module import Module
 from ultime.subsystem import Subsystem
 from subsystems.slider import Slider
+from commands.arm.maintain import Maintain
 
 
 class HardwareModule(Module):
     def __init__(self):
         super().__init__()
         self.subsystems: list[Subsystem] = []
+
+        self.arm = Arm()
+        self.arm.setDefaultCommand(Maintain(self.arm))
 
         self.controller = commands2.button.CommandXboxController(0)
         self.panel_1 = commands2.button.CommandJoystick(1)
