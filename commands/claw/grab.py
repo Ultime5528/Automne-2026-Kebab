@@ -8,6 +8,7 @@ class Grab(Command):
 
     def __init__(self, claw: Claw):
         super().__init__()
+
         self.claw = claw
         self.addRequirements(self.claw)
 

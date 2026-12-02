@@ -14,10 +14,6 @@ class Claw(Subsystem):
         self._motor = rev.SparkMax(
             ports.CAN.claw_motor, rev.SparkMax.MotorType.kBrushless
         )
-        self.switch = Switch(
-            Switch.Type.NormallyOpen,
-            ports.DIO.claw_switch_min,
-        )
 
     def grab(self):
         self._motor.set(self.speed_motor)
@@ -31,6 +27,8 @@ class Claw(Subsystem):
     def stop(self):
         self._motor.stopMotor()
 
-    def is_open(self) -> bool:
-        return self.switch.isPressed()
 
+    def logValues(self):
+        super().logValues()
+        self.log("is_open", self.is_open())
+        self.log("motor_output", self._motor.get())
