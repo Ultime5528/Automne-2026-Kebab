@@ -11,3 +11,6 @@ class Maintain(Command):
 
     def execute(self):
         self.arm.maintain()
+
+    def end(self):
+        self.arm.stop()
