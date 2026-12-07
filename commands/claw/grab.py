@@ -4,8 +4,6 @@ from ultime.command import Command
 
 
 class Grab(Command):
-
-
     def __init__(self, claw: Claw):
         super().__init__()
 
@@ -14,7 +12,6 @@ class Grab(Command):
 
     def execute(self):
         self.claw.grab()
-
 
     def end(self, interrupted: bool):
         self.claw.stop()

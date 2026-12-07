@@ -28,8 +28,8 @@ class ControlModule(Module):
         hardware.controller.rightBumper().whileTrue(Move_up(hardware.arm))
         hardware.controller.leftBumper().whileTrue(Move_down(hardware.arm))
 
-        hardware.controller.rightTrigger().whileTrue(SlideRight(hardware.arm))
-        hardware.controller.leftTrigger().whileTrue(SlideLeft(hardware.arm))
+        hardware.controller.rightTrigger().whileTrue(SlideRight(hardware.slider))
+        hardware.controller.leftTrigger().whileTrue(SlideLeft(hardware.slider))
 
         hardware.controller.x().whileTrue(Grab(hardware.claw))
         hardware.controller.b().whileTrue(Ungrab(hardware.claw))

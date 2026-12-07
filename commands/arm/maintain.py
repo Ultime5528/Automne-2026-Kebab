@@ -12,5 +12,5 @@ class Maintain(Command):
     def execute(self):
         self.arm.maintain()
 
-    def end(self):
+    def end(self, interrupted: bool):
         self.arm.stop()

@@ -30,5 +30,4 @@ class Claw(Subsystem):
 
     def logValues(self):
         super().logValues()
-        self.log("is_open", self.is_open())
         self.log("motor_output", self._motor.get())

@@ -15,9 +15,6 @@ class HardwareModule(Module):
         super().__init__()
         self.subsystems: list[Subsystem] = []
 
-        self.arm = Arm()
-        self.arm.setDefaultCommand(Maintain(self.arm))
-
         self.controller = commands2.button.CommandXboxController(0)
         self.panel_1 = commands2.button.CommandJoystick(1)
         self.panel_2 = commands2.button.CommandJoystick(2)
@@ -25,6 +22,7 @@ class HardwareModule(Module):
         self.pdp = PowerDistribution()
 
         self.arm = self.addSubsystem(Arm())
+        self.arm.setDefaultCommand(Maintain(self.arm))
         self.slider = self.addSubsystem(Slider())
         self.claw = self.addSubsystem(Claw())
 

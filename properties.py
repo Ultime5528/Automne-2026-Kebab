@@ -19,7 +19,8 @@ def getNTInst() -> NetworkTableInstance:
 
         _nt_inst.stopLocal()
         _nt_inst.startClient4("properties-py")
-        _nt_inst.setServerTeam(5528)
+        # _nt_inst.setServerTeam(5528)
+        _nt_inst.setServer("169.254.140.145")
 
     return _nt_inst
 

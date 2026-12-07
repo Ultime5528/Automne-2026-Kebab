@@ -13,7 +13,6 @@ Order port numbers, ex:
 
 
 class CAN(Immutable):
-
     claw_motor = 0
     arm_motor = 1
     slider_motor = 2
