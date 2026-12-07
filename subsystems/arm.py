@@ -8,7 +8,7 @@ from ultime.switch import Switch
 
 class Arm(Subsystem):
 
-    speed_motor = autoproperty(0.1)
+    speed_motor = autoproperty(0.2)
     speed_maintain = autoproperty(0.05)
 
     def __init__(self):
