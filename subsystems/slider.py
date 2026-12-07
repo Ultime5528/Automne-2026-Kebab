@@ -1,4 +1,5 @@
 import rev
+import wpilib
 
 import ports
 from ultime.autoproperty import autoproperty
@@ -10,9 +11,7 @@ class Slider(Subsystem):
 
     def __init__(self):
         super().__init__()
-        self._motor = rev.SparkMax(
-            ports.CAN.slider_motor, rev.SparkMax.MotorType.kBrushless
-        )
+        self._motor = wpilib.VictorSP(ports.PWM.slider_motor)
 
     def slide_right(self):
         self._motor.set(self.speed)

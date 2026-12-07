@@ -19,7 +19,6 @@ class Claw(Subsystem):
         self._motor.set(self.speed_motor)
 
 
-
     def ungrab(self):
         self._motor.set(-self.speed_motor)
 

@@ -13,18 +13,16 @@ Order port numbers, ex:
 
 
 class CAN(Immutable):
-    claw_motor = 0
-    arm_motor = 1
-    slider_motor = 2
+    arm_motor = 13
+    claw_motor = 14
 
 
 class PWM(Immutable):
-    pass
+    slider_motor = 0
 
 
 class DIO(Immutable):
-    claw_switch_min = 0
-    arm_switch_max = 2
+    arm_switch_max = 0
 
 
 class PDP(Immutable):
