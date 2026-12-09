@@ -5,7 +5,7 @@ import wpilib
 
 class Ungrab(Command):
 
-    duration = autoproperty(2.5)
+    duration = autoproperty(0.5)
 
     def __init__(self, claw: Claw):
         super().__init__()

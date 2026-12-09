@@ -14,7 +14,7 @@ Order port numbers, ex:
 
 class CAN(Immutable):
     arm_motor = 13
-    claw_motor = 14
+    claw_motor = 2
 
 
 class PWM(Immutable):

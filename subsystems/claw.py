@@ -6,8 +6,8 @@ from ultime.switch import Switch
 
 
 class Claw(Subsystem):
-    speed_motor = autoproperty(0.1)
-
+    speed_motor_grab = autoproperty(0.2)
+    speed_motor_ungrab = autoproperty(-0.05)
     def __init__(self):
         super().__init__()
 
@@ -16,16 +16,13 @@ class Claw(Subsystem):
         )
 
     def grab(self):
-        self._motor.set(self.speed_motor)
-
+        self._motor.set(self.speed_motor_grab)
 
     def ungrab(self):
-        self._motor.set(-self.speed_motor)
-
+        self._motor.set(self.speed_motor_ungrab)
 
     def stop(self):
         self._motor.stopMotor()
-
 
     def logValues(self):
         super().logValues()

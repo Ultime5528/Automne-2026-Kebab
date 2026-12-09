@@ -1,8 +1,11 @@
 from subsystems.arm import Arm
+from ultime.autoproperty import autoproperty
 from ultime.command import Command
 import wpilib
 
 class Move_down(Command):
+
+    delay = autoproperty(3.2)
 
     def __init__(self, arm: Arm):
         super().__init__()
@@ -15,6 +18,9 @@ class Move_down(Command):
 
     def execute(self):
         self.arm.move_down()
+
+    def isFinished(self) -> bool:
+        return self.timer.hasElapsed(self.delay)
 
     def end(self, interrupted: bool):
         self.arm.stop()

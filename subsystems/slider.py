@@ -7,7 +7,7 @@ from ultime.subsystem import Subsystem
 
 
 class Slider(Subsystem):
-    speed = autoproperty(0.1)
+    speed = autoproperty(0.3)
 
     def __init__(self):
         super().__init__()

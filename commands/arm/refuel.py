@@ -11,6 +11,6 @@ class Refuel(SequentialCommandGroup):
 
     def __init__(self, claw: Claw, arm: Arm):
         super().__init__(
-            Move_down(arm).withTimeout(0.5),
+            Move_down(arm).withTimeout(2.5),
             Grab(claw),
         )

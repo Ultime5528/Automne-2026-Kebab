@@ -8,8 +8,9 @@ from ultime.switch import Switch
 
 class Arm(Subsystem):
 
-    speed_motor = autoproperty(0.2)
-    speed_maintain = autoproperty(0.05)
+    speed_motor_down = autoproperty(0.1)
+    speed_motor_up = autoproperty(-0.15)
+    speed_maintain = autoproperty(0.0)
 
     def __init__(self):
         super().__init__()
@@ -18,16 +19,16 @@ class Arm(Subsystem):
         )
 
         self.arm_switch_max = Switch(
-            Switch.Type.NormallyOpen,
+            Switch.Type.NormallyClosed,
             ports.DIO.arm_switch_max,
         )
 
     def move_up(self):
-        self._motor.set(self.speed_motor)
+        self._motor.set(self.speed_motor_up)
 
 
     def move_down(self):
-        self._motor.set(-self.speed_motor)
+        self._motor.set(self.speed_motor_down)
 
 
     def maintain(self):
@@ -40,3 +41,5 @@ class Arm(Subsystem):
     def is_up(self) -> bool:
         return self.arm_switch_max.isPressed()
 
+    def logValues(self):
+        self.log("is_up", self.is_up())

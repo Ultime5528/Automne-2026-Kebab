@@ -1,5 +1,4 @@
 from subsystems.claw import Claw
-from ultime.autoproperty import autoproperty
 from ultime.command import Command
 
 
